@@ -1,0 +1,56 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data Explorer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>🚀 Data Explorer</h1>
+        <p>Explore and discover products</p>
+    </header>
+
+    <section class="controls">
+        <!-- Search -->
+        <input
+            id="search"
+            type="search"
+            placeholder="Search products..."
+        >
+
+        <!-- Sort -->
+        <button id="sortBtn">Sort A-Z</button>
+
+        <!-- Category Filter -->
+        <select id="categoryFilter">
+            <option value="all">All Categories</option>
+            <option value="beauty">Beauty</option>
+            <option value="fragrances">Fragrances</option>
+            <option value="furniture">Furniture</option>
+            <option value="groceries">Groceries</option>
+        </select>
+    </section>
+
+    <!-- Status -->
+    <p id="status">Loading products...</p>
+
+    <!-- Product Cards -->
+    <main id="grid" class="grid"></main>
+
+    <!-- Pagination -->
+    <div class="pagination">
+        <button id="prevBtn" disabled>Previous</button>
+
+        <span id="pageInfo">Page 1</span>
+
+        <button id="nextBtn" disabled>Next</button>
+    </div>
+
+    <script src="app.js"></script>
+
+</body>
+</html>
