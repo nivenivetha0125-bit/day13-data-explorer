@@ -34,3 +34,6 @@ https://dummyjson.com/products?limit=0
 1. Download or clone this repository.
 2. Open the project folder in VS Code.
 3. Run index.html using Live Server.
+## Project Screenshot
+
+![Data Explorer Screenshot](screenshot.png)
